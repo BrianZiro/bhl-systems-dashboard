@@ -13,6 +13,8 @@ Running the Frontend
 Pushing Changes
 Code Guidelines
 Project Structure
+
+
 blh-systems/
 │
 ├── backend/          # Node + Express APIs
@@ -40,6 +42,7 @@ Branch	Purpose
 main	Production-ready code
 backend	All backend development (Node + Express APIs)
 frontend	All frontend development (React app)
+
 Rules:
 Always branch off backend or frontend for features:
 git checkout backend
@@ -73,6 +76,7 @@ Important:
 Never commit .env to GitHub.
 Use .env.example as a template. Copy it to .env and fill values.
 Running the Backend
+
 Navigate to backend folder:
 cd backend
 Install dependencies:
